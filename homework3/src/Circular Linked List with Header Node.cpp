@@ -306,9 +306,9 @@ class Chain{
 template<class T>
 ChainNode<T>* Chain<T>::available = nullptr;
 
-// ========================================
-// 4. Term
-// ========================================
+
+//  Term
+
 
 template<class T>
 struct Term{
@@ -316,9 +316,9 @@ struct Term{
     int exp;
 };
 
-// ========================================
-// 5. Polynomial
-// ========================================
+
+//  Polynomial
+
 
 template<class T>
 class Polynomial{
@@ -534,9 +534,9 @@ class Polynomial{
         }
 };
 
-// ========================================
-// 6. Main
-// ========================================
+
+// Main
+
 
 int main(){
 
